@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Abdullah Al-Shamiry, Product designer">
+<meta property="og:description" content="Case studies: Ehjezlee, Talabya and Malaeb.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315171c'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+<style>body{margin:0}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<title>Abdullah Al-Shamiry Portfolio</title>
+<meta name="description" content="Product designer and analyst. Case studies: Ehjezlee, Talabya and Malaeb.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>/* Layout: one centered 1200px column; full-width bands alternate white / cool tint, like the Figma case studies. Single light theme on purpose. */
+:root{
+  --bg:#ffffff; --tint:#f5f6f8; --ink:#15171c; --ink2:#454a55; --muted:#6a707c; --line:#e3e6eb;
+  --ac:#15171c; --ac-soft:#f1f2f5; --ac-line:#d9dce3; --night:#15171c; --on-night:#f4f5f7; --on-night2:#b8bcc6;
+  --font:"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --r-card:24px; --r-img:18px;
+  color-scheme:light;
+}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.025em;color:var(--ink)}
+h1{font-size:clamp(2.4rem,5.4vw,4.4rem);line-height:1.04;font-weight:700;letter-spacing:-.04em}
+h2{font-size:clamp(1.85rem,3.4vw,2.75rem);line-height:1.1;font-weight:700;letter-spacing:-.035em}
+h3{font-size:1.2rem;line-height:1.3;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+figure{margin:0}
+dl,dd{margin:0}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + 12px)}
+
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(clamp(16px,4vw,40px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,4vw,40px),env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(56px,8vw,112px)}
+.tint{background:var(--tint)}
+[id]{scroll-margin-top:84px}
+
+/* header */
+.masthead{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.topin{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:-.02em;text-decoration:none;font-size:1.02rem}
+.masthead ul{display:flex;gap:clamp(12px,2.4vw,28px);flex-wrap:wrap}
+.masthead nav a{text-decoration:none;color:var(--ink2);font-weight:500;font-size:.95rem;padding:6px 0}
+.masthead nav a:hover,.masthead nav a[aria-current]{color:var(--ink)}
+.masthead nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--ink)}
+
+/* type helpers */
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ac);margin-bottom:14px}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ac);margin-bottom:10px}
+.sublabel{font-size:.85rem;font-weight:600;color:var(--ink);margin:22px 0 10px}
+.lede{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--ink2);max-width:62ch;margin-top:22px}
+.body{color:var(--ink2);font-size:1.05rem;max-width:64ch}
+.small{color:var(--muted);font-size:.95rem;margin-top:8px;max-width:64ch}
+.note{color:var(--muted);font-size:.88rem;margin-top:28px;max-width:80ch}
+.split{display:grid;grid-template-columns:5fr 6fr;gap:clamp(20px,5vw,72px);align-items:end;margin-bottom:clamp(32px,5vw,56px)}
+.split > *{min-width:0}
+@media (max-width:860px){.split{grid-template-columns:1fr;align-items:start}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:999px;padding:12px 22px;font:600 .95rem/1.2 var(--font);text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+
+/* cards & grids */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:clamp(20px,3vw,36px);min-width:0}
+.card h3{margin-bottom:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.two.top{align-items:start}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.stack{display:grid;gap:clamp(16px,2vw,24px)}
+.wide{margin-top:clamp(16px,2vw,24px)}
+.two + .two,.two + .wide,.wide + .two{margin-top:clamp(16px,2vw,24px)}
+@media (max-width:860px){.two,.three{grid-template-columns:1fr}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500;color:var(--ink2);background:#fff}
+.chips.soft li{background:var(--ac-soft);border-color:var(--ac-line);color:var(--ink)}
+.ticks{display:grid;gap:10px;margin-top:16px}
+.ticks li{position:relative;padding-left:28px;color:var(--ink2)}
+.ticks li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--ac-soft);box-shadow:inset 0 0 0 1px var(--ac-line)}
+.ticks li::after{content:"";position:absolute;left:5px;top:calc(.42em + 4px);width:6px;height:4px;border-left:2px solid var(--ac);border-bottom:2px solid var(--ac);transform:rotate(-45deg)}
+.did{margin-top:clamp(28px,4vw,40px)}
+
+/* home hero */
+.hero h1{max-width:18ch}
+.hstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(40px,6vw,72px);border-top:1px solid var(--line);padding-top:28px}
+.hstats div{display:flex;flex-direction:column-reverse;gap:4px}
+.hstats dd{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:700;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.hstats dt{color:var(--muted);font-size:.92rem}
+@media (max-width:640px){.hstats{grid-template-columns:1fr}}
+
+/* work cards */
+.works{display:grid;gap:clamp(20px,3vw,32px)}
+.work a{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;text-decoration:none;transition:border-color .2s ease,box-shadow .2s ease}
+.work a:hover{border-color:var(--ac);box-shadow:0 18px 40px -24px rgba(21,23,28,.35)}
+.wimg{aspect-ratio:1/1;overflow:hidden;background:var(--tint)}
+.wimg img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.work a:hover .wimg img{transform:scale(1.02)}
+.wbody{padding:clamp(22px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+.wbody h3{font-size:clamp(1.5rem,2.4vw,2rem);letter-spacing:-.03em;line-height:1.15}
+.wbody .small{margin-top:14px}
+.wstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0;padding-top:20px;border-top:1px solid var(--line)}
+.wstats div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.num{font-size:1.5rem;font-weight:700;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+.cap{color:var(--muted);font-size:.84rem;line-height:1.35}
+.more{font-weight:600;color:var(--ac);display:inline-flex;gap:6px}
+.more span{transition:transform .2s ease}
+.work a:hover .more span{transform:translateX(4px)}
+@media (max-width:900px){.work a{grid-template-columns:1fr}.wimg{aspect-ratio:4/3}}
+
+/* home process */
+.process{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.process li{border-top:2px solid var(--ink);padding-top:18px;min-width:0}
+.process span{font-size:.8rem;font-weight:700;color:var(--muted);letter-spacing:.06em}
+.process h3{margin:8px 0 8px;font-size:1.08rem}
+.process p{color:var(--ink2);font-size:.94rem}
+@media (max-width:1000px){.process{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}}
+@media (max-width:560px){.process{grid-template-columns:1fr}}
+
+/* timeline */
+.timeline{display:grid;gap:16px;margin-top:6px}
+.timeline li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.timeline li:last-child{border-bottom:0;padding-bottom:0}
+.timeline span{color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums;padding-top:1px}
+.timeline b{display:block;font-weight:600}
+.timeline em{display:block;font-style:normal;color:var(--muted);font-size:.92rem}
+
+/* closing / contact */
+.closing{background:var(--night);color:var(--on-night)}
+.closing h2{color:#fff}
+.closing .body{color:var(--on-night2);margin-top:16px}
+.closing .eyebrow{color:var(--on-night2)}
+.closing .btn{background:#fff;color:var(--night);border-color:#fff}
+.closing .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.closing .btn.ghost:hover{border-color:#fff}
+.closing :focus-visible{outline-color:#fff}
+.nextrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.mail{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;margin-top:32px}
+.mono{font-size:clamp(1.2rem,3vw,1.75rem);font-weight:600;letter-spacing:-.01em;user-select:all;word-break:break-all}
+.copied{color:var(--on-night2);font-size:.9rem;min-height:1em}
+
+.foot{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:.88rem}
+.footin{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* case pages */
+.back{display:inline-block;text-decoration:none;color:var(--muted);font-weight:500;font-size:.94rem;margin-bottom:clamp(24px,4vw,40px)}
+.back:hover{color:var(--ink)}
+.chero{padding-block:clamp(32px,5vw,64px) clamp(48px,7vw,96px)}
+.chero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
+.chero h1{font-size:clamp(2.3rem,4.6vw,3.9rem)}
+.chero-img img{border-radius:28px;width:100%}
+.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.meta dt{font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.meta dd{font-weight:600;font-size:.95rem;margin-top:4px}
+@media (max-width:900px){.chero-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.meta{grid-template-columns:1fr}}
+
+.ngroups{display:grid;gap:28px}
+.ngroup{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;align-items:start;padding-top:24px;border-top:1px solid var(--line)}
+.ngroup:first-child{border-top:0;padding-top:0}
+.ngroup .label{color:var(--muted);margin:10px 0 0}
+.nrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.stat{display:flex;flex-direction:column;gap:2px;min-width:0}
+.stat .num{font-size:clamp(2rem,4vw,3.25rem);letter-spacing:-.04em;line-height:1.05}
+.stat .cap{font-size:.92rem}
+@media (max-width:700px){.ngroup{grid-template-columns:1fr;gap:8px}.ngroup .label{margin:0}}
+@media (max-width:460px){.nrow{grid-template-columns:1fr 1fr}}
+
+.side h3{margin-top:2px}
+.strip{background:var(--tint);overflow:hidden}
+.strip img{width:100%;min-height:200px;object-fit:cover}
+
+.steps{display:flex;flex-wrap:wrap;gap:10px 8px;margin-bottom:clamp(24px,3vw,32px);align-items:center}
+.steps li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.92rem}
+.steps li span{color:var(--ac);font-size:.78rem;font-weight:700}
+.steps li:not(:last-child)::after{content:"â†’";color:var(--muted);margin-left:14px;font-weight:400}
+.fr{display:grid;gap:10px}
+.fr li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:8px;color:var(--ink2);font-size:.95rem}
+.fr span{color:var(--ac);font-weight:700;font-size:.8rem;padding-top:3px;font-variant-numeric:tabular-nums}
+.diagram{margin-top:20px}
+.diagram img{width:100%;border-radius:12px}
+.dscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dscroll img{min-width:820px}
+
+.tscroll{overflow-x:auto;margin-top:18px;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:420px}
+th,td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--line)}
+tr:last-child th,tr:last-child td{border-bottom:0}
+th{width:118px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--tint)}
+td{color:var(--ink2)}
+td ol{list-style:decimal;padding-left:1.2em;display:grid;gap:6px}
+td ul{display:grid;gap:4px}
+td ul.msgs li{display:grid;grid-template-columns:20px 1fr}
+td ul.msgs b{color:var(--ac)}
+tr:last-child td{color:var(--ac);font-weight:600}
+
+.dec p:not(.label){color:var(--ink2);margin-top:8px;font-size:.96rem}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px) clamp(12px,2vw,24px);margin-top:clamp(28px,4vw,48px)}
+.shot{width:100%;filter:drop-shadow(0 0 .5px rgba(21,23,28,.35)) drop-shadow(0 8px 18px rgba(21,23,28,.08))}
+.shots figcaption{display:flex;gap:8px;margin-top:12px;font-size:.9rem;color:var(--ink2);line-height:1.4}
+.shots figcaption span{color:var(--ac);font-weight:700;font-size:.78rem;padding-top:2px;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.cscroll{overflow-x:auto;margin-top:8px;padding-bottom:4px}
+.colors{display:grid;gap:8px;min-width:720px}
+.crow{display:grid;grid-template-columns:88px repeat(var(--cols),minmax(0,1fr));gap:6px;align-items:center}
+.crow.head span{font-size:.72rem;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.cname{font-size:.86rem;font-weight:600}
+.sw{height:44px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(21,23,28,.08);position:relative}
+.crow.named{margin-bottom:18px}
+.sw i{position:absolute;top:100%;left:2px;margin-top:4px;font-style:normal;font-size:.7rem;color:var(--muted);white-space:nowrap}
+.dsimg{margin-top:20px}
+.dsimg img{width:100%;border-radius:12px}
+.dsimg.flush{padding:0;overflow:hidden}
+.dsimg.flush img{border-radius:0}
+.radii{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 16px;margin-top:22px}
+.radii li{display:grid;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;align-items:center}
+.rbox{grid-row:1/3;width:48px;height:48px;border-top:3px solid var(--ac);border-left:3px solid var(--ac);background:var(--ac-soft)}
+.radii b{font-size:1rem;font-variant-numeric:tabular-nums}
+.radii span:not(.rbox){color:var(--muted);font-size:.85rem;line-height:1.3}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="masthead"><div class="wrap topin">
+  <a class="brand" href="#">Abdullah Al-Shamiry</a>
+  <nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<div id="content" tabindex="-1">
+<main class="view" id="home" data-view aria-labelledby="home-title">
+<section class="band hero"><div class="wrap">
+  <p class="eyebrow">Product designer &amp; analyst · Based in the UK</p>
+  <h1 id="home-title">I design clear, usable apps, from the first requirement to the last screen.</h1>
+  <p class="lede">I’m Abdullah. Since 2019 I’ve designed mobile apps, web apps and systems for booking, shopping and sport. I start with the requirements and use cases, then design the flows, the screens and the design system, and work with developers through handoff.</p>
+  <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  <dl class="hstats">
+    <div><dt>Downloads across three live apps</dt><dd>100K+</dd></div>
+    <div><dt>Google Play ratings</dt><dd>4.0–4.4 ★</dd></div>
+    <div><dt>Designing products since</dt><dd>2019</dd></div>
+  </dl>
+</div></section>
+
+<section class="band tint" id="work" aria-labelledby="work-title"><div class="wrap">
+  <div class="split"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Three apps, live on iOS and Android</h2></div>
+  <p class="body">Each case study walks through the problem, the analysis behind it, three key flows and the design system. I was the product designer and analyst on all three.</p></div>
+  <ol class="works"><li class="work" style="--ac:#118587"><a href="#ehjezlee" aria-label="Ehjezlee case study: Booking a getaway in Yemen, made simple">
+<figure class="wimg"><img src="img/ehj-hero.webp" width="1400" height="1443" alt="" decoding="async"></figure>
+<div class="wbody"><p class="eyebrow">Ehjezlee · Booking · Mobile app</p><h3>Booking a getaway in Yemen, made simple</h3><p class="small">Ehjezlee is a booking platform for chalets, hotels, event halls and more in Yemen. Guests find and book a place in minutes; owners list their properties and manage every booking from their phone.</p>
+<div class="wstats"><div><span class="num">68K+</span><span class="cap">Downloads</span></div><div><span class="num">17K+</span><span class="cap">Customer accounts</span></div><div><span class="num">159</span><span class="cap">Properties listed</span></div></div><span class="more">Read the case study <span aria-hidden="true">→</span></span></div></a></li><li class="work" style="--ac:#ba1639"><a href="#talabya" aria-label="Talabya case study: Shop the stores you follow">
+<figure class="wimg"><img src="img/tal-hero.webp" width="1400" height="1352" alt="" loading="lazy" decoding="async"></figure>
+<div class="wbody"><p class="eyebrow">Talabya · Social commerce · Mobile app</p><h3>Shop the stores you follow</h3><p class="small">Talabya is a social commerce app in Yemen. Customers follow stores, shop from posts and reels, and pay by cash on delivery or a local wallet. Store owners list products, promote them and fulfill orders from the same app.</p>
+<div class="wstats"><div><span class="num">20K+</span><span class="cap">Downloads</span></div><div><span class="num">56</span><span class="cap">Stores</span></div><div><span class="num">833</span><span class="cap">Completed orders</span></div></div><span class="more">Read the case study <span aria-hidden="true">→</span></span></div></a></li><li class="work" style="--ac:#586d07"><a href="#malaeb" aria-label="Malaeb case study: Book a field, find a game">
+<figure class="wimg"><img src="img/mal-hero.webp" width="1400" height="1348" alt="" loading="lazy" decoding="async"></figure>
+<div class="wbody"><p class="eyebrow">Malaeb · Sports booking · Mobile app</p><h3>Book a field, find a game</h3><p class="small">Malaeb is a sports booking platform in Yemen. Players book a football field by the hour or join a public match; field owners run their whole schedule, app and phone bookings alike, from their own app.</p>
+<div class="wstats"><div><span class="num">14K+</span><span class="cap">Downloads</span></div><div><span class="num">26K+</span><span class="cap">Bookings managed</span></div><div><span class="num">61</span><span class="cap">Venues</span></div></div><span class="more">Read the case study <span aria-hidden="true">→</span></span></div></a></li></ol>
+</div></section>
+
+<section class="band" id="process" aria-labelledby="proc-title"><div class="wrap">
+  <div class="split"><div><p class="eyebrow">How I work</p><h2 id="proc-title">Analysis first, then screens</h2></div>
+  <p class="body">Complex services go wrong when the screens come before the rules. I map who uses the system, what each person needs to do and what can go wrong, so every screen answers a real requirement and every edge case has a message.</p></div>
+  <ol class="process">
+    <li><span>01</span><h3>Requirements</h3><p>I meet the stakeholders and write functional requirements for each user, plus the non-functional ones the whole system has to meet.</p></li>
+    <li><span>02</span><h3>Context diagram</h3><p>One picture of the system and everything it talks to: users, admin tools, payments, SMS and maps.</p></li>
+    <li><span>03</span><h3>Use cases</h3><p>A diagram per user, then a table per use case with validation, special cases and the exact feedback messages.</p></li>
+    <li><span>04</span><h3>Flows and screens</h3><p>Each use case becomes one or more screens. I test the flows with users and simplify where people get stuck.</p></li>
+    <li><span>05</span><h3>Design system and handoff</h3><p>Shared tokens, components and every state, so developers build it once and both sides of the product stay consistent.</p></li>
+  </ol>
+</div></section>
+
+<section class="band tint" id="about" aria-labelledby="about-title"><div class="wrap">
+  <div class="split"><div><p class="eyebrow">About</p><h2 id="about-title">Designer and analyst in one</h2></div>
+  <p class="body">I trained in information technology and systems analysis, so I’m as comfortable with requirements, ERDs and data flows as I am with prototypes. I’ve led a software analysis and design department, set up its processes and run usability testing. I moved to the UK for an MSc in Human-Computer Interaction at UCA.</p></div>
+  <div class="two top">
+    <div class="card"><p class="label">Experience</p>
+      <ol class="timeline">
+        <li><span>2023–2025</span><div><b>Software Analysis &amp; Design Manager</b><em>Move Forward Co.</em></div></li>
+        <li><span>2022–2023</span><div><b>UX/UI Designer &amp; Front-End Developer</b><em>Venus Agency</em></div></li>
+        <li><span>2021–2022</span><div><b>System Analyst &amp; UX/UI Designer</b><em>Visualsoft Co.</em></div></li>
+        <li><span>2020–2022</span><div><b>Software Analyst &amp; UX/UI Designer</b><em>DevStation Co.</em></div></li>
+        <li><span>2019–2021</span><div><b>UX/UI Designer, then Software Analyst &amp; Design Officer</b><em>Temmam Light Co.</em></div></li>
+      </ol>
+    </div>
+    <div class="stack">
+      <div class="card"><p class="label">Education</p>
+        <ol class="timeline">
+          <li><span>2025–2026</span><div><b>MSc Human-Computer Interaction</b><em>University for the Creative Arts (UCA)</em></div></li>
+          <li><span>2017–2021</span><div><b>BSc Information Technology</b><em>Sana’a University</em></div></li>
+        </ol>
+      </div>
+      <div class="card"><p class="label">Skills and tools</p>
+        <ul class="chips">
+          <li>UX/UI design</li><li>Interaction design</li><li>User research</li><li>Usability testing</li><li>Software analysis &amp; system design</li><li>Use cases &amp; ERDs</li><li>Design systems</li><li>Prototyping</li><li>Figma</li><li>Adobe XD</li><li>Sketch</li><li>HTML, CSS, JavaScript, Vue</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band closing" id="contact" aria-labelledby="contact-title"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h2 id="contact-title">Let’s talk</h2>
+  <p class="body">I’m open to UX and product design roles in the UK. The quickest way to reach me is by email.</p>
+  <div class="mail"><span id="email" class="mono">its.shamiry@gmail.com</span><button type="button" class="btn" id="copy">Copy email</button><span class="copied" id="copied" role="status" aria-live="polite"></span></div>
+</div></section>
+</main>
+<article class="view case" id="ehjezlee" data-view hidden style="--ac:#118587;--ac-soft:#f0fdfb;--ac-line:#97f8ee" aria-labelledby="ehjezlee-title">
+<header class="band chero"><div class="wrap">
+<a class="back" href="#work">← All work</a>
+<div class="chero-grid">
+  <div class="chero-text">
+    <p class="eyebrow">Ehjezlee · Case study</p>
+    <h1 id="ehjezlee-title">Booking a getaway in Yemen, made simple</h1>
+    <p class="lede">Ehjezlee is a booking platform for chalets, hotels, event halls and more in Yemen. Guests find and book a place in minutes; owners list their properties and manage every booking from their phone.</p>
+    <dl class="meta"><div><dt>Role</dt><dd>Product designer &amp; analyst</dd></div><div><dt>Product</dt><dd>Guest app + Owner app</dd></div><div><dt>Status</dt><dd>Live on iOS and Android</dd></div></dl>
+  </div>
+  <figure class="chero-img"><img src="img/ehj-hero.webp" width="1400" height="1443" alt="Three Ehjezlee screens: a chalet&#x27;s details, the guest home feed with special offers, and the booking calendar." decoding="async"></figure>
+</div></div></header>
+<section class="band tint" aria-labelledby="ehjezlee-num"><div class="wrap">
+<h2 class="eyebrow" id="ehjezlee-num">By the numbers</h2>
+<div class="ngroups"><div class="ngroup"><h3 class="label">Reach</h3><div class="nrow"><div class="stat"><span class="num">68K+</span><span class="cap">Downloads</span></div><div class="stat"><span class="num">4.0 ★</span><span class="cap">Google Play rating</span></div><div class="stat"><span class="num">94</span><span class="cap">Google Play reviews</span></div></div></div><div class="ngroup"><h3 class="label">Usage</h3><div class="nrow"><div class="stat"><span class="num">17K+</span><span class="cap">Customer accounts</span></div><div class="stat"><span class="num">159</span><span class="cap">Properties listed</span></div><div class="stat"><span class="num">1,300+</span><span class="cap">Bookings</span></div></div></div></div>
+<p class="note">Ehjezlee launched on August 1, 2024. Figures as of October 2026, from Google Play, the App Store and the production database.</p></div></section>
+<section class="band" aria-labelledby="ehjezlee-ov"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Overview</p><h2 id="ehjezlee-ov">Two apps, one booking platform</h2></div><p class="body">Finding a chalet for a family weekend used to mean calling owners one by one to ask about dates, prices and deposits. I designed two connected apps: one where guests discover and book places, and one where owners list their properties and run every booking.</p></div>
+<div class="two"><div class="card side"><p class="label">Guest app</p><h3>Find a place and book it</h3><ul class="ticks"><li>Browse chalets, hotels and event halls by city</li><li>See real availability and price packages</li><li>Pay the booking deposit with local banks and wallets</li></ul></div><div class="card side"><p class="label">Owner app</p><h3>List a property and run it</h3><ul class="ticks"><li>Add a property in short, guided steps</li><li>Track bookings in a calendar or a list</li><li>Add phone bookings, block days and create coupons</li></ul></div></div>
+<div class="did"><p class="label">What I did</p><ul class="chips"><li>User research</li><li>Information architecture</li><li>User flows</li><li>Wireframes</li><li>UI design</li><li>Design system</li><li>Developer handoff</li></ul></div>
+</div></section>
+<div class="strip" aria-hidden="true"><img src="img/ehj-mockups.webp" width="1920" height="520" alt="" loading="lazy" decoding="async"></div>
+<section class="band tint" aria-labelledby="ehjezlee-pr"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Process</p><h2 id="ehjezlee-pr">From requirements to screens</h2></div><p class="body">At the start of every project, I meet with the stakeholders to gather all the requirements of the product. I write down what each user needs to do and what the system has to handle. That becomes a context diagram, a use case diagram for each user and a full table for each use case. Each use case then turns into one or more screens. Some of these steps might be added or removed based on the size of the project. Here’s a sample from the guest app.</p></div>
+<ol class="steps"><li><span>01</span>Requirements</li><li><span>02</span>Context diagram</li><li><span>03</span>Use case diagrams</li><li><span>04</span>Use case tables</li><li><span>05</span>Screens</li></ol>
+<div class="two">
+  <div class="card"><p class="label">Step 01 · Requirements</p><h3>Requirements per user</h3>
+    <p class="small">Functional requirements are written for each user. Then the non-functional ones the whole system has to meet.</p>
+    <p class="sublabel">Functional · Guest (excerpt)</p>
+    <ol class="fr"><li><span>FR-01</span>Log in or sign up with a Yemeni phone number, confirmed by a one-time code.</li><li><span>FR-02</span>Browse chalets, hotels and event halls by city and property type.</li><li><span>FR-03</span>See a property’s photos, price packages, policies and reviews.</li><li><span>FR-04</span>Pick an available day and a package, then send a booking request to the owner.</li><li><span>FR-05</span>Pay the booking deposit once the owner confirms, and pay the rest on arrival.</li><li><span>FR-06</span>…</li></ol>
+    <p class="sublabel">Non-functional · Whole system</p>
+    <ul class="chips soft"><li>Clarity</li><li>Usability</li><li>Performance</li><li>Reliability</li><li>Security</li><li>Availability</li><li>Scalability</li></ul>
+  </div>
+  <div class="card"><p class="label">Step 02 · Context diagram</p><h3>The system and what it talks to</h3><p class="small">The guest app and the owner app run on one platform. The admin dashboard and outside services sit around it.</p>
+    <figure class="diagram"><img src="img/ehj-context.webp" width="1408" height="1120" alt="Context diagram: the Ehjezlee platform (app backend and API) in the middle, connected to the guest app, the owner app, the admin dashboard, payment providers (Haseb by Al-Kuraimi Bank, Jaib Wallet), an SMS gateway for one-time codes and a maps service for property locations." loading="lazy" decoding="async"></figure></div>
+</div>
+<div class="card wide"><p class="label">Step 03 · Use case diagram</p><h3>Everything a guest can do</h3>
+  <p class="small">The next step is to list all use cases for each user and how they connect with other parts of the system. «include» marks a step that always happens, «extend» marks an optional one.</p>
+  <figure class="diagram dscroll" tabindex="0" aria-label="Use case diagram, scrolls sideways on small screens"><img src="img/ehj-usecase.webp" width="2280" height="1320" alt="Use case diagram for the guest app. The guest can log in or sign up (includes verify phone number), browse places, search places (extends to filter results), view property details, chat with Abqour, rate a stay, book a stay (includes choose a day and package and add guest details, extends to add an extra), pay the booking deposit (includes choose payment method), track a booking, and manage profile and settings. Outside actors: SMS gateway, payment provider, property owner." loading="lazy" decoding="async"></figure></div>
+<div class="two top"><div class="card uc"><p class="label">Step 04 · Use case table</p><h3>Book a stay</h3><p class="small">The core guest use case, written out in full.</p>
+<div class="tscroll"><table><caption class="sr">Use case table: Book a stay</caption><tbody><tr><th scope="row">Function</th><td>Book a stay</td></tr><tr><th scope="row">ID</th><td>1.7</td></tr><tr><th scope="row">Actor</th><td>Guest · Mandatory</td></tr><tr><th scope="row">Data</th><td><ul><li>Booking day</li><li>Price package</li><li>Guest type</li><li>Adults and children</li><li>Extra (optional)</li><li>Agreement to the property’s policies</li></ul></td></tr><tr><th scope="row">Validation</th><td><ul><li>Before: the guest is logged in and the day is available.</li><li>After: the number of guests fits the package.</li></ul></td></tr><tr><th scope="row">Description</th><td><ol><li>On a property’s page, the guest taps Book.</li><li>The calendar shows available days, offer days and the weekend surcharge. The guest picks a day and a price package.</li><li>They choose the guest type and how many adults and children are coming.</li><li>Confirm booking repeats the details, the booking deposit and the property’s cancellation policy.</li><li>The guest agrees to the property’s terms and policies, or sees Message A.</li><li>They can add one Ehjezlee extra, such as a happiness basket or decorations.</li><li>The request goes to the owner for review (Message B). Once confirmed, the guest pays the deposit (ID 1.8).</li></ol></td></tr><tr><th scope="row">Special cases</th><td><ul><li>Days that are already booked can’t be selected.</li><li>If there are more guests than the package allows, Message C is shown.</li><li>If the owner rejects the request, the guest is told why (Message D).</li></ul></td></tr><tr><th scope="row">Feedback</th><td><ul class="msgs"><li><b>A</b> Please accept the terms to confirm your booking.</li><li><b>B</b> Your request is under review.</li><li><b>C</b> This package fits up to 10 people.</li><li><b>D</b> The property couldn’t accept your booking.</li></ul></td></tr><tr><th scope="row">Screens</th><td>Property details → Choose a day → Guest details → Confirm booking → Extras and payment → Request under review</td></tr></tbody></table></div></div><div class="card uc"><p class="label">Step 04 · Use case table</p><h3>Pay the booking deposit</h3><p class="small">The step that turns a confirmed request into a booking.</p>
+<div class="tscroll"><table><caption class="sr">Use case table: Pay the booking deposit</caption><tbody><tr><th scope="row">Function</th><td>Pay the booking deposit</td></tr><tr><th scope="row">ID</th><td>1.8</td></tr><tr><th scope="row">Actor</th><td>Guest · Mandatory</td></tr><tr><th scope="row">Data</th><td><ul><li>Payment method</li><li>Coupon (optional)</li></ul></td></tr><tr><th scope="row">Validation</th><td><ul><li>Before: the owner has confirmed the booking request.</li><li>After: the coupon is valid, and the provider confirms the payment.</li></ul></td></tr><tr><th scope="row">Description</th><td><ol><li>When the owner confirms, the guest gets a notification and opens Pay booking deposit.</li><li>The screen shows the deposit, the total and what’s left to pay on arrival.</li><li>They can enter a coupon. A valid one updates the total (Message A); an invalid one shows Message B.</li><li>They pick one of the available payment methods.</li><li>Confirm deposit pays it and confirms the booking (Message C).</li><li>The guest pays the rest and the security deposit to the owner on arrival.</li></ol></td></tr><tr><th scope="row">Special cases</th><td><ul><li>If the payment fails, the booking stays unpaid and the guest can try another method (Message D).</li><li>If the guest cancels in time, the deposit is refunded under the property’s policy.</li></ul></td></tr><tr><th scope="row">Feedback</th><td><ul class="msgs"><li><b>A</b> Coupon applied.</li><li><b>B</b> This coupon isn’t valid.</li><li><b>C</b> Deposit paid. Your booking is confirmed.</li><li><b>D</b> Payment didn’t go through. Try another method.</li></ul></td></tr><tr><th scope="row">Screens</th><td>Notifications → Pay booking deposit → Booking details</td></tr></tbody></table></div></div></div>
+</div></section>
+<section class="band" aria-labelledby="ehjezlee-f1"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 01 · Guest app</p><h2 id="ehjezlee-f1">Booking a stay</h2></div><p class="body">From browsing to a confirmed booking in a few steps, with every price, policy and deposit visible before the guest commits.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>Availability first</h3><p>The calendar shows bookable days, offer days and weekend surcharges up front, so guests never pick a day that’s already taken.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>No surprises on price</h3><p>Every step repeats the price breakdown: the discount, the booking deposit and what’s left to pay on arrival.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Deposits that fit local payments</h3><p>Guests send a request, the owner confirms it, then the guest pays the booking deposit through the banks and wallets they already use.</p></div></div>
+<ol class="shots"><li><figure><img src="img/ehj-f1-1.webp" width="540" height="1158" alt="Screen: Browse by city and property type" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Browse by city and property type</figcaption></figure></li><li><figure><img src="img/ehj-f1-2.webp" width="540" height="1158" alt="Screen: Photos, packages, policies and reviews" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Photos, packages, policies and reviews</figcaption></figure></li><li><figure><img src="img/ehj-f1-3.webp" width="540" height="1158" alt="Screen: Pick an available day" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Pick an available day</figcaption></figure></li><li><figure><img src="img/ehj-f1-4.webp" width="540" height="1158" alt="Screen: Add guest details" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Add guest details</figcaption></figure></li><li><figure><img src="img/ehj-f1-5.webp" width="540" height="1158" alt="Screen: Review the booking and terms" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Review the booking and terms</figcaption></figure></li><li><figure><img src="img/ehj-f1-6.webp" width="540" height="1158" alt="Screen: Pick extras and a payment method" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Pick extras and a payment method</figcaption></figure></li><li><figure><img src="img/ehj-f1-7.webp" width="540" height="1158" alt="Screen: The owner reviews the request" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>The owner reviews the request</figcaption></figure></li><li><figure><img src="img/ehj-f1-8.webp" width="540" height="1158" alt="Screen: Pay the booking deposit" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Pay the booking deposit</figcaption></figure></li></ol>
+</div></section>
+<section class="band tint" aria-labelledby="ehjezlee-f2"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 02 · Owner app</p><h2 id="ehjezlee-f2">Listing a property</h2></div><p class="body">A listing needs a lot of details, from rooms and amenities to deposits and policies. I split it into short, focused steps so owners can finish it on their phone, even in more than one sitting.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>One question per screen</h3><p>Each step asks for one thing, with a progress bar on top, so a long form never feels long.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>Save and continue later</h3><p>Owners can leave at any step and pick up unfinished properties right from the Add property screen.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Review before submitting</h3><p>A summary of every detail lets owners check and edit before the property goes to review.</p></div></div>
+<ol class="shots"><li><figure><img src="img/ehj-f2-1.webp" width="540" height="1158" alt="Screen: Start with a quick overview" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Start with a quick overview</figcaption></figure></li><li><figure><img src="img/ehj-f2-2.webp" width="540" height="1158" alt="Screen: Choose the property type" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Choose the property type</figcaption></figure></li><li><figure><img src="img/ehj-f2-3.webp" width="540" height="1158" alt="Screen: Pin the address on the map" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Pin the address on the map</figcaption></figure></li><li><figure><img src="img/ehj-f2-4.webp" width="540" height="1158" alt="Screen: Add the bedrooms" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Add the bedrooms</figcaption></figure></li><li><figure><img src="img/ehj-f2-5.webp" width="540" height="1158" alt="Screen: Check the amenities" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Check the amenities</figcaption></figure></li><li><figure><img src="img/ehj-f2-6.webp" width="540" height="1158" alt="Screen: Upload photos and pick a cover" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Upload photos and pick a cover</figcaption></figure></li><li><figure><img src="img/ehj-f2-7.webp" width="540" height="1158" alt="Screen: Set the booking and security deposits" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Set the booking and security deposits</figcaption></figure></li><li><figure><img src="img/ehj-f2-8.webp" width="540" height="1158" alt="Screen: Submit the property for review" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Submit the property for review</figcaption></figure></li></ol>
+</div></section>
+<section class="band" aria-labelledby="ehjezlee-f3"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 03 · Owner app</p><h2 id="ehjezlee-f3">Managing bookings</h2></div><p class="body">Many guests still book by phone. Owners log those bookings next to app bookings in one calendar, so the app stays the single source of truth and double bookings get caught early.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>Two views of one schedule</h3><p>The month view shows how busy each day is at a glance; the list view shows each booking’s time, price and status.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>Phone bookings live here too</h3><p>Owners add manual bookings in a few steps, and the app warns them when a time slot is already taken.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Clear actions on every booking</h3><p>Owners confirm, reject, reschedule or cancel from the booking details, and give guests a reason when they decline.</p></div></div>
+<ol class="shots"><li><figure><img src="img/ehj-f3-1.webp" width="540" height="1158" alt="Screen: Month view of bookings" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Month view of bookings</figcaption></figure></li><li><figure><img src="img/ehj-f3-2.webp" width="540" height="1158" alt="Screen: List view with booking status" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>List view with booking status</figcaption></figure></li><li><figure><img src="img/ehj-f3-3.webp" width="540" height="1158" alt="Screen: Confirm or reject a request" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Confirm or reject a request</figcaption></figure></li><li><figure><img src="img/ehj-f3-4.webp" width="540" height="1158" alt="Screen: Add a phone booking: pick a package" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Add a phone booking: pick a package</figcaption></figure></li><li><figure><img src="img/ehj-f3-5.webp" width="540" height="1158" alt="Screen: Taken time slots are flagged" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Taken time slots are flagged</figcaption></figure></li><li><figure><img src="img/ehj-f3-6.webp" width="540" height="1158" alt="Screen: Record the deposit and the balance" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Record the deposit and the balance</figcaption></figure></li><li><figure><img src="img/ehj-f3-7.webp" width="540" height="1158" alt="Screen: Block bookings on a day" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Block bookings on a day</figcaption></figure></li><li><figure><img src="img/ehj-f3-8.webp" width="540" height="1158" alt="Screen: Browse and filter booking history" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Browse and filter booking history</figcaption></figure></li></ol>
+</div></section>
+<section class="band" aria-labelledby="ehjezlee-ds"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Design system</p><h2 id="ehjezlee-ds">One system for two apps</h2></div><p class="body">Both apps share one component library and one set of color tokens, so a booking card, a price package or a calendar day looks the same to the guest and to the owner. Status colors carry the same meaning everywhere, from a new request to a finished stay.</p></div>
+<div class="card wide"><p class="label">Color</p><div class="cscroll"><div class="colors" style="--cols:11"><div class="crow head"><span class="cname"></span><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span><span>950</span></div><div class="crow"><span class="cname">Primary</span><span class=sw style=background:#f0fdfb title=#f0fdfb></span><span class=sw style=background:#cbfcf7 title=#cbfcf7></span><span class=sw style=background:#97f8ee title=#97f8ee></span><span class=sw style=background:#5bede4 title=#5bede4></span><span class=sw style=background:#29d8d2 title=#29d8d2></span><span class=sw style=background:#11c5c2 title=#11c5c2></span><span class=sw style=background:#0cacad title=#0cacad></span><span class=sw style=background:#118587 title=#118587></span><span class=sw style=background:#12696c title=#12696c></span><span class=sw style=background:#124d4f title=#124d4f></span><span class=sw style=background:#032d30 title=#032d30></span></div><div class="crow"><span class="cname">Gray</span><span class=sw style=background:#f7f7f8 title=#f7f7f8></span><span class=sw style=background:#edeef1 title=#edeef1></span><span class=sw style=background:#d8dadf title=#d8dadf></span><span class=sw style=background:#b6bac3 title=#b6bac3></span><span class=sw style=background:#8e95a2 title=#8e95a2></span><span class=sw style=background:#6b7280 title=#6b7280></span><span class=sw style=background:#5b616e title=#5b616e></span><span class=sw style=background:#4a4f5a title=#4a4f5a></span><span class=sw style=background:#40444c title=#40444c></span><span class=sw style=background:#383b42 title=#383b42></span><span class=sw style=background:#25272c title=#25272c></span></div><div class="crow"><span class="cname">Success</span><span class=sw style=background:#f0fdf4 title=#f0fdf4></span><span class=sw style=background:#dcfce7 title=#dcfce7></span><span class=sw style=background:#baf8d0 title=#baf8d0></span><span class=sw style=background:#85f0ac title=#85f0ac></span><span class=sw style=background:#48e080 title=#48e080></span><span class=sw style=background:#20c55d title=#20c55d></span><span class=sw style=background:#15a44a title=#15a44a></span><span class=sw style=background:#14813d title=#14813d></span><span class=sw style=background:#156634 title=#156634></span><span class=sw style=background:#13542d title=#13542d></span><span class=sw style=background:#052e16 title=#052e16></span></div><div class="crow"><span class="cname">Warning</span><span class=sw style=background:#fdfaed title=#fdfaed></span><span class=sw style=background:#f8f0cd title=#f8f0cd></span><span class=sw style=background:#f1df96 title=#f1df96></span><span class=sw style=background:#eac95f title=#eac95f></span><span class=sw style=background:#e5b53a title=#e5b53a></span><span class=sw style=background:#df9e30 title=#df9e30></span><span class=sw style=background:#c3751c title=#c3751c></span><span class=sw style=background:#a2551b title=#a2551b></span><span class=sw style=background:#84431c title=#84431c></span><span class=sw style=background:#6d381a title=#6d381a></span><span class=sw style=background:#3e1c0a title=#3e1c0a></span></div><div class="crow"><span class="cname">Danger</span><span class=sw style=background:#fef2f2 title=#fef2f2></span><span class=sw style=background:#fde3e3 title=#fde3e3></span><span class=sw style=background:#fccccc title=#fccccc></span><span class=sw style=background:#f9a8a8 title=#f9a8a8></span><span class=sw style=background:#f37676 title=#f37676></span><span class=sw style=background:#e94a4a title=#e94a4a></span><span class=sw style=background:#d62c2c title=#d62c2c></span><span class=sw style=background:#b32222 title=#b32222></span><span class=sw style=background:#951f1f title=#951f1f></span><span class=sw style=background:#7c2020 title=#7c2020></span><span class=sw style=background:#430c0c title=#430c0c></span></div><div class="crow named"><span class="cname">Base</span><span class="sw" style="background:#ffffff" title="White"><i>White</i></span></div></div></div></div>
+<div class="two top"><div class="card"><p class="label">Typography</p><h3>Ten sizes, from display to fine print</h3><p class="small">Set in Graphik Arabic. Each size has a tight line height for one-line labels and a relaxed one for paragraphs.</p><figure class="dsimg"><img src="img/ehj-ds-type.webp" width="1404" height="1194" alt="Typography: Ten sizes, from display to fine print" loading="lazy" decoding="async"></figure></div><div class="card"><p class="label">Status</p><h3>One color per booking status</h3><p class="small">A booking moves through five statuses. Each keeps its color on every card, list and detail screen in both apps.</p><figure class="dsimg"><img src="img/ehj-ds-status.webp" width="1404" height="800" alt="Status: One color per booking status" loading="lazy" decoding="async"></figure></div><div class="card"><p class="label">Shape &amp; depth</p><h3>Corners, shadow and the brand gradient</h3><p class="small">Five corner radii cover every surface, from small buttons to pills. Cards lift with one soft shadow, and main actions use the brand gradient, which darkens when pressed.</p>
+<ul class="radii"><li><span class="rbox" style="border-top-left-radius:12px"></span><b>12</b><span>Card small, Button small</span></li><li><span class="rbox" style="border-top-left-radius:16px"></span><b>16</b><span>Button, Input</span></li><li><span class="rbox" style="border-top-left-radius:20px"></span><b>20</b><span>Card</span></li><li><span class="rbox" style="border-top-left-radius:24px"></span><b>24</b><span>Container</span></li><li><span class="rbox" style="border-top-left-radius:999px"></span><b>Full</b><span>Pills, avatars</span></li></ul></div></div>
+<div class="card wide"><p class="label">Component states</p><h3>Every state is designed, not just the default</h3><p class="small">Each button type has a default, pressed and disabled state. Inputs change as the user types, so it’s always clear which field is active.</p><figure class="dsimg"><img src="img/ehj-ds-states.webp" width="1600" height="603" alt="Every state is designed, not just the default" loading="lazy" decoding="async"></figure></div>
+<figure class="card wide dsimg flush"><img src="img/ehj-ds-components.webp" width="1600" height="954" alt="Ehjezlee component library: buttons, inputs, cards and other components" loading="lazy" decoding="async"></figure>
+</div></section>
+<section class="band closing"><div class="wrap">
+<h2>Thanks for reading</h2><p class="body">Ehjezlee has been live on the App Store and Google Play since August 2024, with 68K+ downloads, 17K+ customer accounts and 159 properties listed.</p>
+<div class="nextrow"><a class="btn ghost" href="#work">← All work</a><a class="btn" href="#talabya">Next: Talabya →</a></div>
+</div></section>
+</article><article class="view case" id="talabya" data-view hidden style="--ac:#ba1639;--ac-soft:#fff1f2;--ac-line:#fdced3" aria-labelledby="talabya-title">
+<header class="band chero"><div class="wrap">
+<a class="back" href="#work">← All work</a>
+<div class="chero-grid">
+  <div class="chero-text">
+    <p class="eyebrow">Talabya · Case study</p>
+    <h1 id="talabya-title">Shop the stores you follow</h1>
+    <p class="lede">Talabya is a social commerce app in Yemen. Customers follow stores, shop from posts and reels, and pay by cash on delivery or a local wallet. Store owners list products, promote them and fulfill orders from the same app.</p>
+    <dl class="meta"><div><dt>Role</dt><dd>Product designer &amp; analyst</dd></div><div><dt>Product</dt><dd>Customer + store owner</dd></div><div><dt>Status</dt><dd>Live on iOS and Android</dd></div></dl>
+  </div>
+  <figure class="chero-img"><img src="img/tal-hero.webp" width="1400" height="1352" alt="Three Talabya screens: the store owner&#x27;s dashboard, the customer feed of store posts, and a product page." decoding="async"></figure>
+</div></div></header>
+<section class="band tint" aria-labelledby="talabya-num"><div class="wrap">
+<h2 class="eyebrow" id="talabya-num">By the numbers</h2>
+<div class="ngroups"><div class="ngroup"><h3 class="label">Reach</h3><div class="nrow"><div class="stat"><span class="num">20K+</span><span class="cap">Downloads</span></div><div class="stat"><span class="num">4.4 ★</span><span class="cap">Google Play rating</span></div><div class="stat"><span class="num">54</span><span class="cap">Google Play ratings</span></div></div></div><div class="ngroup"><h3 class="label">Usage</h3><div class="nrow"><div class="stat"><span class="num">10K+</span><span class="cap">Customer sign-ups</span></div><div class="stat"><span class="num">56</span><span class="cap">Stores</span></div><div class="stat"><span class="num">2,300+</span><span class="cap">Products</span></div></div></div><div class="ngroup"><h3 class="label">Conversion</h3><div class="nrow"><div class="stat"><span class="num">53%</span><span class="cap">Downloads that signed up</span></div><div class="stat"><span class="num">3.3%</span><span class="cap">Install-to-purchase</span></div><div class="stat"><span class="num">833</span><span class="cap">Completed orders</span></div></div></div></div>
+<p class="note">Talabya has been live since August 2024. I designed it until August 2025. Figures as of October 2026. For comparison, UXCam puts retail apps at 1.38% install-to-purchase.</p></div></section>
+<section class="band" aria-labelledby="talabya-ov"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Overview</p><h2 id="talabya-ov">One app, two sides</h2></div><p class="body">Talabya puts shopping and selling in one place. Stores publish posts and reels the way they would on social media, and every post links straight to a product. I designed both sides of the app: the customer’s, from the feed to a tracked order, and the store owner’s, from opening a store to handing an order to a driver.</p></div>
+<div class="two"><div class="card side"><p class="label">Customer side</p><h3>Follow, shop and track</h3><ul class="ticks"><li>Follow stores and shop from posts, reels and stories</li><li>Pay by cash on delivery, wallet or bank</li><li>Track each order and rate it when it arrives</li></ul></div><div class="card side"><p class="label">Store owner side</p><h3>Run the whole store</h3><ul class="ticks"><li>Open a store and choose a plan</li><li>List products with colors, sizes and prices</li><li>Accept, prepare and deliver orders</li></ul></div></div>
+<div class="did"><p class="label">What I did</p><ul class="chips"><li>Information architecture</li><li>User flows</li><li>Wireframes</li><li>UI design</li><li>Design system</li><li>Developer handoff</li></ul></div>
+</div></section>
+<div class="strip" aria-hidden="true"><img src="img/tal-mockups.webp" width="1920" height="520" alt="" loading="lazy" decoding="async"></div>
+<section class="band tint" aria-labelledby="talabya-pr"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Process</p><h2 id="talabya-pr">From requirements to screens</h2></div><p class="body">At the start of every project, I meet with the stakeholders to gather all the requirements of the product. I write down what each user needs to do and what the system has to handle. That becomes a context diagram, a use case diagram for each user and a full table for each use case. Each use case then turns into one or more screens. Some of these steps might be added or removed based on the size of the project. Here’s a sample from the customer side.</p></div>
+<ol class="steps"><li><span>01</span>Requirements</li><li><span>02</span>Context diagram</li><li><span>03</span>Use case diagrams</li><li><span>04</span>Use case tables</li><li><span>05</span>Screens</li></ol>
+<div class="two">
+  <div class="card"><p class="label">Step 01 · Requirements</p><h3>Requirements per user</h3>
+    <p class="small">Functional requirements are written for each user. Then the non-functional ones the whole system has to meet.</p>
+    <p class="sublabel">Functional · Customer (excerpt)</p>
+    <ol class="fr"><li><span>FR-01</span>Sign up and log in with a Yemeni phone number, confirmed by a one-time code.</li><li><span>FR-02</span>Browse a feed of store posts, reels and stories, and follow stores.</li><li><span>FR-03</span>Search for stores and products and filter the results.</li><li><span>FR-04</span>Choose a product’s size and color and add it to the cart. Each store has its own cart.</li><li><span>FR-05</span>Check out with a delivery address, a payment currency and method, and an optional coupon.</li><li><span>FR-06</span>…</li></ol>
+    <p class="sublabel">Non-functional · Whole system</p>
+    <ul class="chips soft"><li>Familiarity</li><li>Usability</li><li>Performance</li><li>Reliability</li><li>Security</li><li>Availability</li><li>Scalability</li></ul>
+  </div>
+  <div class="card"><p class="label">Step 02 · Context diagram</p><h3>The system and what it talks to</h3><p class="small">Both sides of the app run on one platform. The admin dashboard and outside services sit around it.</p>
+    <figure class="diagram"><img src="img/tal-context.webp" width="1408" height="1120" alt="Context diagram: the Talabya platform (app backend and API) in the middle, connected to the customer, the store owner, the admin dashboard, payment providers (Floosak, Haseb by Al-Kuraimi Bank), an SMS gateway for one-time codes and a maps service for delivery addresses." loading="lazy" decoding="async"></figure></div>
+</div>
+<div class="card wide"><p class="label">Step 03 · Use case diagram</p><h3>Everything a customer can do</h3>
+  <p class="small">The next step is to list all use cases for each user and how they connect with other parts of the system. «include» marks a step that always happens, «extend» marks an optional one.</p>
+  <figure class="diagram dscroll" tabindex="0" aria-label="Use case diagram, scrolls sideways on small screens"><img src="img/tal-usecase.webp" width="2280" height="1320" alt="Use case diagram for the customer app. The customer can sign up or log in (includes verify phone number), browse the feed, search stores and products (extends to filter results), follow a store, view a product, add to cart, place an order (includes choose delivery address and choose payment method, extends to apply a coupon), rate an order (includes rate products), track an order, and manage profile and settings. Outside actors: SMS gateway, payment provider, store owner." loading="lazy" decoding="async"></figure></div>
+<div class="two top"><div class="card uc"><p class="label">Step 04 · Use case table</p><h3>Place an order</h3><p class="small">The core customer use case, written out in full.</p>
+<div class="tscroll"><table><caption class="sr">Use case table: Place an order</caption><tbody><tr><th scope="row">Function</th><td>Place an order</td></tr><tr><th scope="row">ID</th><td>1.7</td></tr><tr><th scope="row">Actor</th><td>Customer · Mandatory</td></tr><tr><th scope="row">Data</th><td><ul><li>Delivery address</li><li>Order notes (optional)</li><li>Payment currency</li><li>Payment method</li><li>Coupon code (optional)</li></ul></td></tr><tr><th scope="row">Validation</th><td><ul><li>Before: the customer is logged in and the cart has at least one product in stock.</li><li>After: the coupon is valid for this store, and wallet or bank payments are confirmed by the provider.</li></ul></td></tr><tr><th scope="row">Description</th><td><ol><li>In a store’s cart, the customer taps Go to checkout.</li><li>Checkout lists the store, products, quantities and totals.</li><li>The customer picks a delivery address or adds a new one (ID 1.8).</li><li>They choose a payment currency, then one of the methods available for it.</li><li>They can enter a coupon code. A valid code adds the discount to the invoice (Message A); an invalid one shows Message B.</li><li>The invoice shows the subtotal, delivery fee and discount.</li><li>Confirm order sends it to the store as a new order and shows Message C.</li></ol></td></tr><tr><th scope="row">Special cases</th><td><ul><li>If a product sells out before the order is confirmed, it’s flagged in checkout and has to be removed (Message D).</li><li>If a wallet or bank payment fails, no order is created and the customer can pick another method (Message E).</li></ul></td></tr><tr><th scope="row">Feedback</th><td><ul class="msgs"><li><b>A</b> Coupon applied.</li><li><b>B</b> This coupon isn’t valid for this store.</li><li><b>C</b> Your order was sent to the store.</li><li><b>D</b> This product just sold out.</li><li><b>E</b> Payment didn’t go through. Try another method.</li></ul></td></tr><tr><th scope="row">Screens</th><td>Cart → Checkout → Delivery addresses → Add new location → Order details</td></tr></tbody></table></div></div><div class="card uc"><p class="label">Step 04 · Use case table</p><h3>Rate an order</h3><p class="small">A smaller, optional use case that closes the loop after delivery.</p>
+<div class="tscroll"><table><caption class="sr">Use case table: Rate an order</caption><tbody><tr><th scope="row">Function</th><td>Rate an order</td></tr><tr><th scope="row">ID</th><td>1.11</td></tr><tr><th scope="row">Actor</th><td>Customer · Optional</td></tr><tr><th scope="row">Data</th><td>Rating for each product (1 to 5)</td></tr><tr><th scope="row">Validation</th><td><ul><li>Before: the order is completed and hasn’t been rated yet.</li><li>After: none.</li></ul></td></tr><tr><th scope="row">Description</th><td><ol><li>In My orders, the customer opens a completed order (ID 1.9).</li><li>Order details shows a Rate order prompt at the top.</li><li>Rate products lists every product in the order, each with a 1-to-5 rating.</li><li>Save rating stores the ratings and shows Message A.</li><li>Product ratings are added to each product’s average and to the store’s rating.</li></ol></td></tr><tr><th scope="row">Special cases</th><td>If the customer leaves before saving, nothing is stored and the prompt stays on the order.</td></tr><tr><th scope="row">Feedback</th><td><ul class="msgs"><li><b>A</b> Thanks for rating your order.</li></ul></td></tr><tr><th scope="row">Screens</th><td>Orders → Order details → Rate products</td></tr></tbody></table></div></div></div>
+</div></section>
+<section class="band" aria-labelledby="talabya-f1"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 01 · Customer side</p><h2 id="talabya-f1">Buying from a store</h2></div><p class="body">From a post in the feed to an order on its way, with the product, the price and the way to pay clear at every step.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>The feed is the storefront</h3><p>Posts and reels carry the product, its price and an Order now button, so customers can go from browsing to buying in one tap.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>One cart per store</h3><p>Each store has its own cart and its own checkout, so customers always know which store they’re buying from and what that order costs.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Local ways to pay</h3><p>Customers pick a currency first, then pay by cash on delivery or through Floosak or Haseb by Al-Kuraimi Bank.</p></div></div>
+<ol class="shots"><li><figure><img src="img/tal-f1-1.webp" width="540" height="1158" alt="Screen: Discover products in the feed" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Discover products in the feed</figcaption></figure></li><li><figure><img src="img/tal-f1-2.webp" width="540" height="1158" alt="Screen: Search stores and products" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Search stores and products</figcaption></figure></li><li><figure><img src="img/tal-f1-3.webp" width="540" height="1158" alt="Screen: Browse a store’s products" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Browse a store’s products</figcaption></figure></li><li><figure><img src="img/tal-f1-4.webp" width="540" height="1158" alt="Screen: Pick a size and color" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Pick a size and color</figcaption></figure></li><li><figure><img src="img/tal-f1-5.webp" width="540" height="1158" alt="Screen: See a separate cart for each store" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>See a separate cart for each store</figcaption></figure></li><li><figure><img src="img/tal-f1-6.webp" width="540" height="1158" alt="Screen: Review what’s in the cart" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Review what’s in the cart</figcaption></figure></li><li><figure><img src="img/tal-f1-7.webp" width="540" height="1158" alt="Screen: Choose a currency and how to pay" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Choose a currency and how to pay</figcaption></figure></li><li><figure><img src="img/tal-f1-8.webp" width="540" height="1158" alt="Screen: Track the order" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Track the order</figcaption></figure></li></ol>
+</div></section>
+<section class="band tint" aria-labelledby="talabya-f2"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 02 · Store owner side</p><h2 id="talabya-f2">Setting up a store</h2></div><p class="body">Providing growth to businesses. Owners can open a store, list their products and start promoting them from their phone.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>A plan for every size</h3><p>Basic, Standard and Enterprise are written for home businesses, shops and factories, so owners can see which one fits.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>Options that match the product</h3><p>Owners turn on colors, sizes or both, then set the quantity and price for each. Products without options skip the step.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Promotion built in</h3><p>Every post has to link to a product, and coupons take either a percentage off the order or a discount on delivery.</p></div></div>
+<ol class="shots"><li><figure><img src="img/tal-f2-1.webp" width="540" height="1158" alt="Screen: Choose a plan" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Choose a plan</figcaption></figure></li><li><figure><img src="img/tal-f2-2.webp" width="540" height="1158" alt="Screen: Add the store’s details" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Add the store’s details</figcaption></figure></li><li><figure><img src="img/tal-f2-3.webp" width="540" height="1158" alt="Screen: Pay for the subscription" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Pay for the subscription</figcaption></figure></li><li><figure><img src="img/tal-f2-4.webp" width="540" height="1158" alt="Screen: Enter a product’s basic details" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Enter a product’s basic details</figcaption></figure></li><li><figure><img src="img/tal-f2-5.webp" width="540" height="1158" alt="Screen: Add colors and quantities" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Add colors and quantities</figcaption></figure></li><li><figure><img src="img/tal-f2-6.webp" width="540" height="1158" alt="Screen: Upload a cover and extra photos" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Upload a cover and extra photos</figcaption></figure></li><li><figure><img src="img/tal-f2-7.webp" width="540" height="1158" alt="Screen: Link a new post to a product" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Link a new post to a product</figcaption></figure></li><li><figure><img src="img/tal-f2-8.webp" width="540" height="1158" alt="Screen: Create a coupon" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Create a coupon</figcaption></figure></li></ol>
+</div></section>
+<section class="band" aria-labelledby="talabya-f3"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 03 · Store owner side</p><h2 id="talabya-f3">Fulfilling orders</h2></div><p class="body">Every order moves through the same four stages: new, being prepared, out for delivery and completed. Stores have completed 833 orders this way.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>Four stages, one screen</h3><p>The orders screen splits the work by stage, with a count on each, and the next action sits right on the order card.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>A driver for every order</h3><p>Starting a delivery means choosing who’s taking it. The status then changes to Out for delivery, so the customer can follow along.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Ratings go both ways</h3><p>Customers rate orders and products, and stores rate customers, so each side can see who they’re dealing with.</p></div></div>
+<ol class="shots"><li><figure><img src="img/tal-f3-1.webp" width="540" height="1158" alt="Screen: See orders and earnings at a glance" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>See orders and earnings at a glance</figcaption></figure></li><li><figure><img src="img/tal-f3-2.webp" width="540" height="1158" alt="Screen: Accept new orders" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Accept new orders</figcaption></figure></li><li><figure><img src="img/tal-f3-3.webp" width="540" height="1158" alt="Screen: Review the customer and order details" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Review the customer and order details</figcaption></figure></li><li><figure><img src="img/tal-f3-4.webp" width="540" height="1158" alt="Screen: Prepare accepted orders" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Prepare accepted orders</figcaption></figure></li><li><figure><img src="img/tal-f3-5.webp" width="540" height="1158" alt="Screen: Choose a driver for the delivery" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Choose a driver for the delivery</figcaption></figure></li><li><figure><img src="img/tal-f3-6.webp" width="540" height="1158" alt="Screen: Track the delivery" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Track the delivery</figcaption></figure></li><li><figure><img src="img/tal-f3-7.webp" width="540" height="1158" alt="Screen: Read the rating and rate the customer" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Read the rating and rate the customer</figcaption></figure></li><li><figure><img src="img/tal-f3-8.webp" width="540" height="1158" alt="Screen: Create a manual order" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Create a manual order</figcaption></figure></li></ol>
+</div></section>
+<section class="band" aria-labelledby="talabya-ds"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Design system</p><h2 id="talabya-ds">One system for both sides</h2></div><p class="body">Customers and store owners share one component library and one set of color styles, so a product card or an order looks the same on both sides of the sale. A rose and violet gradient carries the brand, and each order stage has its own color, so its status is easy to spot in a long list.</p></div>
+<div class="card wide"><p class="label">Color</p><div class="cscroll"><div class="colors" style="--cols:11"><div class="crow head"><span class="cname"></span><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span><span>950</span></div><div class="crow"><span class="cname">Primary</span><span class=sw style=background:#fff1f2 title=#fff1f2></span><span class=sw style=background:#fee5e6 title=#fee5e6></span><span class=sw style=background:#fdced3 title=#fdced3></span><span class=sw style=background:#fba6af title=#fba6af></span><span class=sw style=background:#f87483 title=#f87483></span><span class=sw style=background:#e83659 title=#e83659></span><span class=sw style=background:#dd2145 title=#dd2145></span><span class=sw style=background:#ba1639 title=#ba1639></span><span class=sw style=background:#9c1536 title=#9c1536></span><span class=sw style=background:#851635 title=#851635></span><span class=sw style=background:#4a0718 title=#4a0718></span></div><div class="crow"><span class="cname">Secondary</span><span class=sw style=background:#efeeff title=#efeeff></span><span class=sw style=background:#e2e0ff title=#e2e0ff></span><span class=sw style=background:#cdc8fd title=#cdc8fd></span><span class=sw style=background:#b1a6fb title=#b1a6fb></span><span class=sw style=background:#9b83f6 title=#9b83f6></span><span class=sw style=background:#8c65ef title=#8c65ef></span><span class=sw style=background:#8049e2 title=#8049e2></span><span class=sw style=background:#703ac8 title=#703ac8></span><span class=sw style=background:#5b32a1 title=#5b32a1></span><span class=sw style=background:#442b74 title=#442b74></span><span class=sw style=background:#2d1c4a title=#2d1c4a></span></div><div class="crow"><span class="cname">Gray</span><span class=sw style=background:#f7f7f8 title=#f7f7f8></span><span class=sw style=background:#edeef1 title=#edeef1></span><span class=sw style=background:#d8dadf title=#d8dadf></span><span class=sw style=background:#b6bac3 title=#b6bac3></span><span class=sw style=background:#8e95a2 title=#8e95a2></span><span class=sw style=background:#6b7280 title=#6b7280></span><span class=sw style=background:#5b616e title=#5b616e></span><span class=sw style=background:#4a4f5a title=#4a4f5a></span><span class=sw style=background:#40444c title=#40444c></span><span class=sw style=background:#383b42 title=#383b42></span><span class=sw style=background:#25272c title=#25272c></span></div><div class="crow"><span class="cname">Success</span><span class=sw style=background:#f0fdf4 title=#f0fdf4></span><span class=sw style=background:#dcfce7 title=#dcfce7></span><span class=sw style=background:#baf8d0 title=#baf8d0></span><span class=sw style=background:#85f0ac title=#85f0ac></span><span class=sw style=background:#48e080 title=#48e080></span><span class=sw style=background:#20c55d title=#20c55d></span><span class=sw style=background:#15a44a title=#15a44a></span><span class=sw style=background:#14813d title=#14813d></span><span class=sw style=background:#156634 title=#156634></span><span class=sw style=background:#13542d title=#13542d></span><span class=sw style=background:#052e16 title=#052e16></span></div><div class="crow"><span class="cname">Warning</span><span class=sw style=background:#fdfaed title=#fdfaed></span><span class=sw style=background:#f8f0cd title=#f8f0cd></span><span class=sw style=background:#f1df96 title=#f1df96></span><span class=sw style=background:#eac95f title=#eac95f></span><span class=sw style=background:#e5b53a title=#e5b53a></span><span class=sw style=background:#df9e30 title=#df9e30></span><span class=sw style=background:#c3751c title=#c3751c></span><span class=sw style=background:#a2551b title=#a2551b></span><span class=sw style=background:#84431c title=#84431c></span><span class=sw style=background:#6d381a title=#6d381a></span><span class=sw style=background:#3e1c0a title=#3e1c0a></span></div><div class="crow"><span class="cname">Danger</span><span class=sw style=background:#fef2f2 title=#fef2f2></span><span class=sw style=background:#fde3e3 title=#fde3e3></span><span class=sw style=background:#fccccc title=#fccccc></span><span class=sw style=background:#f9a8a8 title=#f9a8a8></span><span class=sw style=background:#f37676 title=#f37676></span><span class=sw style=background:#e94a4a title=#e94a4a></span><span class=sw style=background:#d62c2c title=#d62c2c></span><span class=sw style=background:#b32222 title=#b32222></span><span class=sw style=background:#951f1f title=#951f1f></span><span class=sw style=background:#7c2020 title=#7c2020></span><span class=sw style=background:#430c0c title=#430c0c></span></div><div class="crow named"><span class="cname">Base</span><span class="sw" style="background:#ffffff" title="White"><i>White</i></span></div></div></div></div>
+<div class="two top"><div class="card"><p class="label">Typography</p><h3>Eleven sizes, from display to fine print</h3><p class="small">Set in Ping AR + LT. Most sizes come in a tight line height for single-line labels and a taller one for paragraphs, in up to three weights.</p><figure class="dsimg"><img src="img/tal-ds-type.webp" width="1404" height="1300" alt="Typography: Eleven sizes, from display to fine print" loading="lazy" decoding="async"></figure></div><div class="card"><p class="label">Status</p><h3>One color per order status</h3><p class="small">An order moves through five statuses. Each keeps its color on the order card and on the order details, so the customer and the store read it the same way.</p><figure class="dsimg"><img src="img/tal-ds-status.webp" width="1404" height="800" alt="Status: One color per order status" loading="lazy" decoding="async"></figure></div><div class="card"><p class="label">Shape &amp; depth</p><h3>Corners, shadow and the brand gradient</h3><p class="small">Five corner radii cover every surface, from small buttons to bottom sheets. One soft shadow lifts cards, and the rose-to-violet gradient marks the main action.</p>
+<ul class="radii"><li><span class="rbox" style="border-top-left-radius:8px"></span><b>8</b><span>Small button, Tab</span></li><li><span class="rbox" style="border-top-left-radius:12px"></span><b>12</b><span>Button, Input, Small card</span></li><li><span class="rbox" style="border-top-left-radius:16px"></span><b>16</b><span>Card</span></li><li><span class="rbox" style="border-top-left-radius:24px"></span><b>24</b><span>Bottom sheet, Dialog</span></li><li><span class="rbox" style="border-top-left-radius:999px"></span><b>Full</b><span>Badge, Icon button</span></li></ul></div></div>
+<div class="card wide"><p class="label">Component states</p><h3>Every state is designed, not just the default</h3><p class="small">Each button type has a default, pressed and disabled state, a small size and an icon-only version. Inputs add a title, a hint, icons, a prefix or a suffix only when the field needs them.</p><figure class="dsimg"><img src="img/tal-ds-states.webp" width="1600" height="679" alt="Every state is designed, not just the default" loading="lazy" decoding="async"></figure></div>
+<figure class="card wide dsimg flush"><img src="img/tal-ds-components.webp" width="1600" height="1024" alt="Talabya component library: buttons, inputs, cards and other components" loading="lazy" decoding="async"></figure>
+</div></section>
+<section class="band closing"><div class="wrap">
+<h2>Thanks for reading</h2><p class="body">Talabya has been live on the App Store and Google Play since August 2024, with 20K+ downloads, 56 stores and 833 completed orders.</p>
+<div class="nextrow"><a class="btn ghost" href="#work">← All work</a><a class="btn" href="#malaeb">Next: Malaeb →</a></div>
+</div></section>
+</article><article class="view case" id="malaeb" data-view hidden style="--ac:#586d07;--ac-soft:#feffe4;--ac-line:#edff50" aria-labelledby="malaeb-title">
+<header class="band chero"><div class="wrap">
+<a class="back" href="#work">← All work</a>
+<div class="chero-grid">
+  <div class="chero-text">
+    <p class="eyebrow">Malaeb · Case study</p>
+    <h1 id="malaeb-title">Book a field, find a game</h1>
+    <p class="lede">Malaeb is a sports booking platform in Yemen. Players book a football field by the hour or join a public match; field owners run their whole schedule, app and phone bookings alike, from their own app.</p>
+    <dl class="meta"><div><dt>Role</dt><dd>Product designer &amp; analyst</dd></div><div><dt>Product</dt><dd>Player app + Field owner app</dd></div><div><dt>Status</dt><dd>Live on iOS and Android</dd></div></dl>
+  </div>
+  <figure class="chero-img"><img src="img/mal-hero.webp" width="1400" height="1348" alt="Three Malaeb screens on a dark theme: a field&#x27;s prices and time-of-day rates, the player home feed of nearby fields, and a booking&#x27;s details." decoding="async"></figure>
+</div></div></header>
+<section class="band tint" aria-labelledby="malaeb-num"><div class="wrap">
+<h2 class="eyebrow" id="malaeb-num">By the numbers</h2>
+<div class="ngroups"><div class="ngroup"><h3 class="label">Reach</h3><div class="nrow"><div class="stat"><span class="num">14K+</span><span class="cap">Downloads</span></div><div class="stat"><span class="num">4.1 ★</span><span class="cap">Google Play rating</span></div><div class="stat"><span class="num">66</span><span class="cap">Google Play reviews</span></div></div></div><div class="ngroup"><h3 class="label">Usage</h3><div class="nrow"><div class="stat"><span class="num">26K+</span><span class="cap">Bookings managed</span></div><div class="stat"><span class="num">61</span><span class="cap">Venues</span></div><div class="stat"><span class="num">11K+</span><span class="cap">Customers</span></div></div></div></div>
+<p class="note">Malaeb launched on December 3, 2023. I designed both versions until August 2025. Figures as of October 2026, from Google Play, the App Store and the production database.</p></div></section>
+<section class="band" aria-labelledby="malaeb-ov"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Overview</p><h2 id="malaeb-ov">Two apps, one schedule</h2></div><p class="body">Booking a pitch used to mean calling the field, asking which hours were free and hoping nobody took the slot first. Field staff kept the schedule on paper. I designed two connected apps: one where players find a field and a game, and one where owners run every booking, from the app or by phone.</p></div>
+<div class="two"><div class="card side"><p class="label">Player app</p><h3>Find a field and play</h3><ul class="ticks"><li>Browse fields by area, price and amenities</li><li>Pick a free time slot and pay with local wallets and banks</li><li>Create a public match or join one nearby</li></ul></div><div class="card side"><p class="label">Field owner app</p><h3>Run the field’s schedule</h3><ul class="ticks"><li>See every booking on a day timeline</li><li>Log phone bookings and make them recurring</li><li>Accept requests and sort customers into lists</li></ul></div></div>
+<div class="did"><p class="label">What I did</p><ul class="chips"><li>User research</li><li>Information architecture</li><li>User flows</li><li>Wireframes</li><li>UI design</li><li>Design system</li><li>Redesign (v2)</li><li>Developer handoff</li></ul></div>
+</div></section>
+<div class="strip" aria-hidden="true"><img src="img/mal-mockups.webp" width="1920" height="520" alt="" loading="lazy" decoding="async"></div>
+<section class="band tint" aria-labelledby="malaeb-pr"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Process</p><h2 id="malaeb-pr">From requirements to screens</h2></div><p class="body">At the start of every project, I meet with the stakeholders to gather all the requirements of the product. I write down what each user needs to do and what the system has to handle. That becomes a context diagram, a use case diagram for each user and a full table for each use case. Each use case then turns into one or more screens. Some of these steps might be added or removed based on the size of the project. Here’s a sample from the player app.</p></div>
+<ol class="steps"><li><span>01</span>Requirements</li><li><span>02</span>Context diagram</li><li><span>03</span>Use case diagrams</li><li><span>04</span>Use case tables</li><li><span>05</span>Screens</li></ol>
+<div class="two">
+  <div class="card"><p class="label">Step 01 · Requirements</p><h3>Requirements per user</h3>
+    <p class="small">Functional requirements are written for each user. Then the non-functional ones the whole system has to meet.</p>
+    <p class="sublabel">Functional · Player (excerpt)</p>
+    <ol class="fr"><li><span>FR-01</span>Log in or sign up with a Yemeni phone number, confirmed by a one-time code.</li><li><span>FR-02</span>Find fields by name, area or time, and see their prices, amenities and ratings.</li><li><span>FR-03</span>See which hours are booked and which are free on each day.</li><li><span>FR-04</span>Book a start and end time, then pay in full, pay a booking deposit or pay at the field.</li><li><span>FR-05</span>Turn a booking into a public match, or join a public match nearby.</li><li><span>FR-06</span>…</li></ol>
+    <p class="sublabel">Non-functional · Whole system</p>
+    <ul class="chips soft"><li>Usability</li><li>Sport aesthetic</li><li>Performance</li><li>Reliability</li><li>Security</li><li>Availability</li><li>Scalability</li></ul>
+  </div>
+  <div class="card"><p class="label">Step 02 · Context diagram</p><h3>The system and what it talks to</h3><p class="small">The player app and the field owner app run on one platform. The admin dashboard and outside services sit around it.</p>
+    <figure class="diagram"><img src="img/mal-context.webp" width="1408" height="1120" alt="Context diagram: the Malaeb platform (app backend and API) in the middle, connected to the player app, the field owner app, the admin dashboard, payment providers (Floosak, Haseb by Al-Kuraimi Bank), an SMS gateway for one-time codes and a maps service for field locations." loading="lazy" decoding="async"></figure></div>
+</div>
+<div class="card wide"><p class="label">Step 03 · Use case diagram</p><h3>Everything a player can do</h3>
+  <p class="small">The next step is to list all use cases for each user and how they connect with other parts of the system. «include» marks a step that always happens, «extend» marks an optional one.</p>
+  <figure class="diagram dscroll" tabindex="0" aria-label="Use case diagram, scrolls sideways on small screens"><img src="img/mal-usecase.webp" width="2280" height="1320" alt="Use case diagram for the player app. The player can log in or sign up (includes verify phone number), browse fields, search fields (extends to filter by area or time), view field details, join a public match, leave a match, book a field (includes choose a time slot and choose how to pay, extends to apply a discount code), create a public match (extends to invite players), track a booking, and manage profile and settings. Outside actors: SMS gateway, payment provider, field owner." loading="lazy" decoding="async"></figure></div>
+<div class="two top"><div class="card uc"><p class="label">Step 04 · Use case table</p><h3>Book a field</h3><p class="small">The core player use case, written out in full.</p>
+<div class="tscroll"><table><caption class="sr">Use case table: Book a field</caption><tbody><tr><th scope="row">Function</th><td>Book a field</td></tr><tr><th scope="row">ID</th><td>1.7</td></tr><tr><th scope="row">Actor</th><td>Player · Mandatory</td></tr><tr><th scope="row">Data</th><td><ul><li>Date</li><li>Start and end time</li><li>Discount code (optional)</li><li>Payment option</li><li>Payment method</li></ul></td></tr><tr><th scope="row">Validation</th><td><ul><li>Before: the player is logged in and the selected hours are still free.</li><li>After: the discount code is valid for this field, and the payment is confirmed by the provider.</li></ul></td></tr><tr><th scope="row">Description</th><td><ol><li>On a field’s page, the player opens the Bookings tab and picks a day.</li><li>The timeline grays out booked hours and shows a Book this slot button on every free one.</li><li>The player sets a start and end time and taps Next.</li><li>Complete booking shows the field, date, time and cost.</li><li>They can enter a discount code. A valid code adds the discount (Message A); an invalid one shows Message B.</li><li>They choose to pay in full, pay a booking deposit or pay at the field, then pick a payment method.</li><li>The booking goes to Pending until the field accepts it (Message C). The player can turn it into a public match (ID 1.8).</li></ol></td></tr><tr><th scope="row">Special cases</th><td><ul><li>If the field has the player on Auto-accept, the booking is confirmed right away.</li><li>If the field has the player on Prepaid only, paying at the field isn’t offered.</li><li>If someone books the same hours first, the player is asked to pick another time (Message D).</li><li>If the field declines, the booking moves to Declined (Message E).</li></ul></td></tr><tr><th scope="row">Feedback</th><td><ul class="msgs"><li><b>A</b> Discount applied.</li><li><b>B</b> This code isn’t valid for this field.</li><li><b>C</b> Booking sent. The field will confirm it soon.</li><li><b>D</b> These hours were just booked. Pick another time.</li><li><b>E</b> The field couldn’t accept your booking.</li></ul></td></tr><tr><th scope="row">Screens</th><td>Field details → Bookings timeline → Complete booking → Bookings (Pending) → Booking details</td></tr></tbody></table></div></div><div class="card uc"><p class="label">Step 04 · Use case table</p><h3>Create a public match</h3><p class="small">An optional use case that turns one booking into a full game.</p>
+<div class="tscroll"><table><caption class="sr">Use case table: Create a public match</caption><tbody><tr><th scope="row">Function</th><td>Create a public match</td></tr><tr><th scope="row">ID</th><td>1.8</td></tr><tr><th scope="row">Actor</th><td>Player · Optional</td></tr><tr><th scope="row">Data</th><td><ul><li>Match description</li><li>Age group</li><li>Max players</li><li>Cost per player</li></ul></td></tr><tr><th scope="row">Validation</th><td><ul><li>Before: the player has an upcoming booking without a public match.</li><li>After: none.</li></ul></td></tr><tr><th scope="row">Description</th><td><ol><li>In Booking details, or while booking, the organizer taps Create public match.</li><li>They describe the match and set the age group, max players and cost per player.</li><li>Create match publishes it in the Matches tab for every player (Message A).</li><li>They can invite friends with a link or add players from their contacts.</li><li>Match details shows the organizer who has joined and how many spots are left.</li></ol></td></tr><tr><th scope="row">Special cases</th><td><ul><li>When the match is full, it stops taking players (Message B).</li><li>If the booking is declined or canceled, the match is removed and everyone who joined is notified (Message C).</li></ul></td></tr><tr><th scope="row">Feedback</th><td><ul class="msgs"><li><b>A</b> Your match is live.</li><li><b>B</b> This match is full.</li><li><b>C</b> This match was canceled.</li></ul></td></tr><tr><th scope="row">Screens</th><td>Booking details → Create public match → Add players → Match details</td></tr></tbody></table></div></div></div>
+</div></section>
+<section class="band" aria-labelledby="malaeb-f1"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 01 · Player app</p><h2 id="malaeb-f1">Booking a field</h2></div><p class="body">From finding a field to a confirmed booking, with free slots, prices and payment options visible before the player commits.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>Free slots at a glance</h3><p>The Bookings tab lays the day out as a timeline. Taken hours are grayed out and every free slot has its own Book button, so there’s nothing to ask by phone.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>Prices by time of day</h3><p>Morning, afternoon and night rates are listed up front, and offers show on the field page before the player picks a time.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Pay now or at the field</h3><p>Players pay in full, pay a booking deposit or pay at the field, through Floosak and Al-Kuraimi Bank, which they already use.</p></div></div>
+<ol class="shots"><li><figure><img src="img/mal-f1-1.webp" width="540" height="1158" alt="Screen: Find a field near you" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Find a field near you</figcaption></figure></li><li><figure><img src="img/mal-f1-2.webp" width="540" height="1158" alt="Screen: Search by name, area or time" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Search by name, area or time</figcaption></figure></li><li><figure><img src="img/mal-f1-3.webp" width="540" height="1158" alt="Screen: Check prices, amenities and ratings" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Check prices, amenities and ratings</figcaption></figure></li><li><figure><img src="img/mal-f1-4.webp" width="540" height="1158" alt="Screen: See which hours are still free" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>See which hours are still free</figcaption></figure></li><li><figure><img src="img/mal-f1-5.webp" width="540" height="1158" alt="Screen: Pick a start and end time" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Pick a start and end time</figcaption></figure></li><li><figure><img src="img/mal-f1-6.webp" width="540" height="1158" alt="Screen: Review the booking and choose how to pay" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Review the booking and choose how to pay</figcaption></figure></li><li><figure><img src="img/mal-f1-7.webp" width="540" height="1158" alt="Screen: Wait for the field to accept" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Wait for the field to accept</figcaption></figure></li><li><figure><img src="img/mal-f1-8.webp" width="540" height="1158" alt="Screen: Track the booking and its payment" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Track the booking and its payment</figcaption></figure></li></ol>
+</div></section>
+<section class="band tint" aria-labelledby="malaeb-f2"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 02 · Player app</p><h2 id="malaeb-f2">Organizing a match</h2></div><p class="body">Not every player has a full team. Public matches let a player open their booking to others, so a few friends can turn into a full 7-a-side game.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>A match starts from a booking</h3><p>Any booking can become a public match. The organizer sets the age group, how many players they need and the cost per player.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>Invite friends or open it up</h3><p>Organizers share an invite link or add players from their contacts. Everyone else finds the match in the Matches tab.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Everything needed to decide</h3><p>Before joining, players see the price per player, the time, how many spots are left and where the field is.</p></div></div>
+<ol class="shots"><li><figure><img src="img/mal-f2-1.webp" width="540" height="1158" alt="Screen: Turn a booking into a public match" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>Turn a booking into a public match</figcaption></figure></li><li><figure><img src="img/mal-f2-2.webp" width="540" height="1158" alt="Screen: Invite friends with a link or from contacts" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Invite friends with a link or from contacts</figcaption></figure></li><li><figure><img src="img/mal-f2-3.webp" width="540" height="1158" alt="Screen: Manage the match as its organizer" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Manage the match as its organizer</figcaption></figure></li><li><figure><img src="img/mal-f2-4.webp" width="540" height="1158" alt="Screen: See the match inside the booking" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>See the match inside the booking</figcaption></figure></li><li><figure><img src="img/mal-f2-5.webp" width="540" height="1158" alt="Screen: Browse public matches nearby" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Browse public matches nearby</figcaption></figure></li><li><figure><img src="img/mal-f2-6.webp" width="540" height="1158" alt="Screen: Check the details and join" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Check the details and join</figcaption></figure></li><li><figure><img src="img/mal-f2-7.webp" width="540" height="1158" alt="Screen: See who’s playing, or leave" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>See who’s playing, or leave</figcaption></figure></li><li><figure><img src="img/mal-f2-8.webp" width="540" height="1158" alt="Screen: Keep track of your own matches" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Keep track of your own matches</figcaption></figure></li></ol>
+</div></section>
+<section class="band" aria-labelledby="malaeb-f3"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Flow 03 · Field owner app</p><h2 id="malaeb-f3">Managing bookings</h2></div><p class="body">Most bookings at a field still come by phone. Owners log them next to app bookings, so one timeline shows the whole day. Venues have managed 26K+ bookings this way.</p></div>
+<div class="three"><div class="card dec"><p class="label">Decision 01</p><h3>One timeline per field</h3><p>Each day shows app bookings, phone bookings, recurring bookings and public matches side by side, with free slots ready to book.</p></div><div class="card dec"><p class="label">Decision 02</p><h3>Phone bookings in seconds</h3><p>Owners tap a free slot, enter the customer’s name and phone number, and log what they’ve already paid.</p></div><div class="card dec"><p class="label">Decision 03</p><h3>Recurring bookings and lists</h3><p>Teams that play every week are booked once as a recurring series. Customers can go on Auto-accept, Prepaid only or the Blocklist.</p></div></div>
+<ol class="shots"><li><figure><img src="img/mal-f3-1.webp" width="540" height="1158" alt="Screen: See today’s bookings at a glance" class="shot" loading="lazy" decoding="async"><figcaption><span>01</span>See today’s bookings at a glance</figcaption></figure></li><li><figure><img src="img/mal-f3-2.webp" width="540" height="1158" alt="Screen: Review new requests from the app" class="shot" loading="lazy" decoding="async"><figcaption><span>02</span>Review new requests from the app</figcaption></figure></li><li><figure><img src="img/mal-f3-3.webp" width="540" height="1158" alt="Screen: Make it recurring or add the customer to a list" class="shot" loading="lazy" decoding="async"><figcaption><span>03</span>Make it recurring or add the customer to a list</figcaption></figure></li><li><figure><img src="img/mal-f3-4.webp" width="540" height="1158" alt="Screen: Run the day on one timeline" class="shot" loading="lazy" decoding="async"><figcaption><span>04</span>Run the day on one timeline</figcaption></figure></li><li><figure><img src="img/mal-f3-5.webp" width="540" height="1158" alt="Screen: Log a phone booking" class="shot" loading="lazy" decoding="async"><figcaption><span>05</span>Log a phone booking</figcaption></figure></li><li><figure><img src="img/mal-f3-6.webp" width="540" height="1158" alt="Screen: Track payments on recurring bookings" class="shot" loading="lazy" decoding="async"><figcaption><span>06</span>Track payments on recurring bookings</figcaption></figure></li><li><figure><img src="img/mal-f3-7.webp" width="540" height="1158" alt="Screen: Move a booking to another time" class="shot" loading="lazy" decoding="async"><figcaption><span>07</span>Move a booking to another time</figcaption></figure></li><li><figure><img src="img/mal-f3-8.webp" width="540" height="1158" alt="Screen: Check a customer’s ratings and history" class="shot" loading="lazy" decoding="async"><figcaption><span>08</span>Check a customer’s ratings and history</figcaption></figure></li></ol>
+</div></section>
+<section class="band" aria-labelledby="malaeb-ds"><div class="wrap">
+<div class="split"><div><p class="eyebrow">Design system</p><h2 id="malaeb-ds">One system for two apps</h2></div><p class="body">Both apps share one component library and one set of color styles, so a booking, a match card or a time slot looks the same to the player who books it and the owner who manages it. The dark theme and lime accent keep fields, prices and actions easy to spot, even outdoors at night.</p></div>
+<div class="card wide"><p class="label">Color</p><div class="cscroll"><div class="colors" style="--cols:10"><div class="crow head"><span class="cname"></span><span>50</span><span>100</span><span>200</span><span>300</span><span>400</span><span>500</span><span>600</span><span>700</span><span>800</span><span>900</span></div><div class="crow"><span class="cname">Primary</span><span class=sw style=background:#feffe4 title=#feffe4></span><span class=sw style=background:#fcffc4 title=#fcffc4></span><span class=sw style=background:#f7ff90 title=#f7ff90></span><span class=sw style=background:#edff50 title=#edff50></span><span class=sw style=background:#dbff00 title=#dbff00></span><span class=sw style=background:#c0e600 title=#c0e600></span><span class=sw style=background:#95b800 title=#95b800></span><span class=sw style=background:#708b00 title=#708b00></span><span class=sw style=background:#586d07 title=#586d07></span><span class=sw style=background:#4a5c0b title=#4a5c0b></span></div><div class="crow"><span class="cname">Gray</span><span class=sw style=background:#f8f8f7 title=#f8f8f7></span><span class=sw style=background:#dfdfdd title=#dfdfdd></span><span class=sw style=background:#bfbfbb title=#bfbfbb></span><span class=sw style=background:#969692 title=#969692></span><span class=sw style=background:#6c6d69 title=#6c6d69></span><span class=sw style=background:#555652 title=#555652></span><span class=sw style=background:#333432 title=#333432></span><span class=sw style=background:#1f1f1e title=#1f1f1e></span><span class=sw style=background:#10100f title=#10100f></span><span class=sw style=background:#030303 title=#030303></span></div><div class="crow named"><span class="cname">Status</span><span class="sw" style="background:#20c55d" title="Success"><i>Success</i></span><span class="sw" style="background:rgba(32,197,93,.2)" title="Success 20%"><i>Success 20%</i></span><span class="sw" style="background:#ed9a05" title="Warning"><i>Warning</i></span><span class="sw" style="background:rgba(237,154,5,.2)" title="Warning 20%"><i>Warning 20%</i></span><span class="sw" style="background:#e94a4a" title="Danger"><i>Danger</i></span><span class="sw" style="background:rgba(233,74,74,.2)" title="Danger 20%"><i>Danger 20%</i></span></div><div class="crow named"><span class="cname">Base</span><span class="sw" style="background:#ffffff" title="White"><i>White</i></span></div></div></div></div>
+<div class="two top"><div class="card"><p class="label">Typography</p><h3>Nine sizes, from headline to fine print</h3><p class="small">Set in IBM Plex Sans. Headings come in Medium and Bold and body sizes in Regular and Medium, most with a tight line height for labels and a taller one for paragraphs.</p><figure class="dsimg"><img src="img/mal-ds-type.webp" width="1404" height="1320" alt="Typography: Nine sizes, from headline to fine print" loading="lazy" decoding="async"></figure></div><div class="card"><p class="label">Shape &amp; surfaces</p><h3>Rounded corners and layered dark grays</h3><p class="small">Six corner radii cover every surface, from badges to the bottom nav. Depth comes from surface color more than shadows: cards sit one step lighter than the screen, and badges on photos use a dark blur.</p>
+<ul class="radii"><li><span class="rbox" style="border-top-left-radius:8px"></span><b>8</b><span>Badge, Field picker</span></li><li><span class="rbox" style="border-top-left-radius:12px"></span><b>12</b><span>Price card</span></li><li><span class="rbox" style="border-top-left-radius:20px"></span><b>20</b><span>Card, Snackbar</span></li><li><span class="rbox" style="border-top-left-radius:24px"></span><b>24</b><span>Button, Input</span></li><li><span class="rbox" style="border-top-left-radius:32px"></span><b>32</b><span>Bottom nav</span></li><li><span class="rbox" style="border-top-left-radius:999px"></span><b>Full</b><span>Tag, Tab</span></li></ul></div></div>
+<div class="card wide"><p class="label">Component options</p><h3>One button family, built for dark screens</h3><p class="small">Each button works with text only, a leading or trailing icon, or just an icon, in two sizes. Secondary and ghost buttons switch to a darker fill on lighter cards. Inputs add a title, a hint, icons, a prefix or a suffix only when the field needs them.</p><figure class="dsimg"><img src="img/mal-ds-states.webp" width="1600" height="675" alt="One button family, built for dark screens" loading="lazy" decoding="async"></figure></div>
+<figure class="card wide dsimg flush"><img src="img/mal-ds-components.webp" width="1600" height="1040" alt="Malaeb component library: buttons, inputs, cards and other components" loading="lazy" decoding="async"></figure>
+</div></section>
+<section class="band closing"><div class="wrap">
+<h2>Thanks for reading</h2><p class="body">Malaeb has been live on the App Store and Google Play since December 2023, with 14K+ downloads, 61 venues and 26K+ bookings managed.</p>
+<div class="nextrow"><a class="btn ghost" href="#work">← All work</a><a class="btn" href="#ehjezlee">Next: Ehjezlee →</a></div>
+</div></section>
+</article>
+</div>
+<footer class="foot"><div class="wrap footin"><span>© 2026 Abdullah Al-Shamiry</span><span>Product designer &amp; analyst</span></div></footer>
+<script>(function () {
+  var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
+  var cases = {};
+  views.forEach(function (v) { if (v.id !== 'home') cases[v.id] = v; });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.masthead nav a'));
+  var current = null;
+
+  function show() {
+    var h = decodeURIComponent(location.hash.slice(1));
+    var target = cases[h] ? h : 'home';
+    var changed = current !== target;
+    views.forEach(function (v) { v.hidden = v.id !== target; });
+    current = target;
+    navLinks.forEach(function (a) {
+      var id = a.getAttribute('href').slice(1);
+      var on = (target !== 'home' && id === 'work') || (target === 'home' && id === h);
+      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    if (target === 'home') {
+      var el = h ? document.getElementById(h) : null;
+      if (el) { el.scrollIntoView({ block: 'start' }); }
+      else if (changed) { window.scrollTo(0, 0); }
+    } else {
+      window.scrollTo(0, 0);
+      var t = document.getElementById(target + '-title');
+      if (t) { t.setAttribute('tabindex', '-1'); t.focus({ preventScroll: true }); }
+    }
+  }
+  window.addEventListener('hashchange', show);
+  show();
+
+  var btn = document.getElementById('copy');
+  var out = document.getElementById('copied');
+  var email = document.getElementById('email');
+  if (btn) btn.addEventListener('click', function () {
+    var text = email.textContent.trim();
+    function selectIt() {
+      var r = document.createRange(); r.selectNodeContents(email);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      out.textContent = 'Selected. Press Ctrl+C or âŒ˜C to copy.';
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function () { out.textContent = 'Copied'; }, selectIt);
+    } catch (err) { selectIt(); }
+  });
+})();
+</script>
+</body>
+</html>
