@@ -228,13 +228,19 @@ tr:last-child td{color:var(--ac);font-weight:600}
 .rbox{grid-row:1/3;width:48px;height:48px;border-top:3px solid var(--ac);border-left:3px solid var(--ac);background:var(--ac-soft)}
 .radii b{font-size:1rem;font-variant-numeric:tabular-nums}
 .radii span:not(.rbox){color:var(--muted);font-size:.85rem;line-height:1.3}
+
+.masthead nav a.navcv{border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:var(--ink);font-weight:600}
+.masthead nav a.navcv:hover{border-color:var(--ink)}
+.links{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px}
+.links a{color:#fff;font-weight:600;text-underline-offset:4px}
+.links a:hover{color:var(--on-night2)}
 </style>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header class="masthead"><div class="wrap topin">
   <a class="brand" href="#">Abdullah Al-Shamiry</a>
-  <nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  <nav aria-label="Main"><ul><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a class="navcv" href="Abdullah-Al-Shamiry-CV.pdf" target="_blank" rel="noopener">CV</a></li></ul></nav>
 </div></header>
 <div id="content" tabindex="-1">
 <main class="view" id="home" data-view aria-labelledby="home-title">
@@ -242,7 +248,7 @@ tr:last-child td{color:var(--ac);font-weight:600}
   <p class="eyebrow">Product designer &amp; analyst · Based in the UK</p>
   <h1 id="home-title">I design clear, usable apps, from the first requirement to the last screen.</h1>
   <p class="lede">I’m Abdullah. Since 2019 I’ve designed mobile apps, web apps and systems for booking, shopping and sport. I start with the requirements and use cases, then design the flows, the screens and the design system, and work with developers through handoff.</p>
-  <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="Abdullah-Al-Shamiry-CV.pdf" target="_blank" rel="noopener">View CV (PDF)</a><a class="btn ghost" href="#contact">Get in touch</a></div>
   <dl class="hstats">
     <div><dt>Downloads across three live apps</dt><dd>100K+</dd></div>
     <div><dt>Google Play ratings</dt><dd>4.0–4.4 ★</dd></div>
@@ -279,7 +285,7 @@ tr:last-child td{color:var(--ac);font-weight:600}
 
 <section class="band tint" id="about" aria-labelledby="about-title"><div class="wrap">
   <div class="split"><div><p class="eyebrow">About</p><h2 id="about-title">Designer and analyst in one</h2></div>
-  <p class="body">I trained in information technology and systems analysis, so I’m as comfortable with requirements, ERDs and data flows as I am with prototypes. I’ve led a software analysis and design department, set up its processes and run usability testing. I moved to the UK for an MSc in Human-Computer Interaction at UCA.</p></div>
+  <p class="body">I trained in information technology and systems analysis, so I’m as comfortable with requirements, ERDs and data flows as I am with prototypes. I’ve led a software analysis and design department, set up its processes and run usability testing. I’m now based in the UK, completing an MSc in Human-Computer Interaction at UCA as a Chevening scholar.</p></div>
   <div class="two top">
     <div class="card"><p class="label">Experience</p>
       <ol class="timeline">
@@ -311,6 +317,7 @@ tr:last-child td{color:var(--ac);font-weight:600}
   <h2 id="contact-title">Let’s talk</h2>
   <p class="body">I’m open to UX and product design roles in the UK. The quickest way to reach me is by email.</p>
   <div class="mail"><span id="email" class="mono">its.shamiry@gmail.com</span><button type="button" class="btn" id="copy">Copy email</button><span class="copied" id="copied" role="status" aria-live="polite"></span></div>
+  <ul class="links"><li><a href="https://www.linkedin.com/in/its-shamiry" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></li><li><a href="Abdullah-Al-Shamiry-CV.pdf" target="_blank" rel="noopener">CV (PDF) <span aria-hidden="true">↗</span></a></li></ul>
 </div></section>
 </main>
 <article class="view case" id="ehjezlee" data-view hidden style="--ac:#118587;--ac-soft:#f0fdfb;--ac-line:#97f8ee" aria-labelledby="ehjezlee-title">
